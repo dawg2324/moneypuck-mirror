@@ -1,6 +1,6 @@
 {
-  "data_date_et": "2026-11-27",
-  "generated_at_utc": "2026-11-27T23:22:49Z",
+  "data_date_et": "2026-11-28",
+  "generated_at_utc": "2026-11-28T21:38:52Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [],
@@ -183,12 +183,12 @@
       "ok": true
     },
     "starters": {
-      "games_found": 3,
-      "note": "no starters posted yet",
+      "games_found": 0,
       "ok": true,
       "source": "fallback_scrape",
+      "unmapped_teams": [],
       "upstream_keyerror": "'Utah Mammoth'",
-      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-27"
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-28"
     },
     "teams": {
       "ok": true
