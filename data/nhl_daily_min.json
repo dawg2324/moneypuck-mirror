@@ -1,6 +1,6 @@
 {
-  "data_date_et": "2026-11-29",
-  "generated_at_utc": "2026-11-29T22:06:49Z",
+  "data_date_et": "2026-11-30",
+  "generated_at_utc": "2026-12-01T04:35:22Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [],
@@ -176,15 +176,18 @@
       "ok": true
     },
     "odds_current": {
-      "error": "HTTP Error 401: Unauthorized",
-      "ok": false
+      "ok": true
     },
     "rest": {
       "ok": true
     },
     "starters": {
-      "error": "upstream starters not a list",
-      "ok": false
+      "games_found": 0,
+      "ok": true,
+      "source": "fallback_scrape",
+      "unmapped_teams": [],
+      "upstream_keyerror": "'Utah Mammoth'",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-30"
     },
     "teams": {
       "ok": true
@@ -194,10 +197,10 @@
     "game_rest_count": 0,
     "goalies_count": 0,
     "league_avg_lambda": 6.267057926829268,
-    "odds_games_filtered_out_by_date": 0,
+    "odds_games_filtered_out_by_date": 9,
     "odds_games_filtered_out_missing_commence_time": 0,
     "odds_games_slim_count": 0,
-    "odds_games_unfiltered_count": 0,
+    "odds_games_unfiltered_count": 9,
     "starters_count": 0,
     "teams_count": 32,
     "teams_ok": true
