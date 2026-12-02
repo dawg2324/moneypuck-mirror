@@ -1,6 +1,6 @@
 {
   "data_date_et": "2026-12-02",
-  "generated_at_utc": "2026-12-02T12:21:56Z",
+  "generated_at_utc": "2026-12-02T13:02:47Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [
@@ -46,7 +46,7 @@
         "totals": {
           "best": {
             "over_book": "betonlineag",
-            "over_price": 100,
+            "over_price": 101,
             "under_book": "draftkings",
             "under_price": -115
           },
@@ -59,7 +59,7 @@
         "h2h": {
           "best": {
             "away_book": "betrivers",
-            "away_price": 117,
+            "away_price": 116,
             "home_book": "betus",
             "home_price": -125
           },
