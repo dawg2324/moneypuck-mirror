@@ -1,25 +1,20 @@
-data_date_et: 2026-12-05
-generated_at_utc: 2026-12-05T22:15:18Z
+data_date_et: 2026-12-06
+generated_at_utc: 2026-12-06T21:44:31Z
 schema_version: 1.0.14
 
-counts: odds_games_slim_count=9, game_rest_count=9, teams_count=32, starters_count=0
+counts: odds_games_slim_count=5, game_rest_count=5, teams_count=32, starters_count=0
 starters: No starters posted yet (signals ignore goalie adjustments).
 
 MONEYLINE SIGNALS
-1) 8:10 PM ET PHI @ MIN | PHI ML 180 (betrivers) | model 56.8% | implied 35.7% | edge +21.0pp | fair -131 | rest_adv_home 0 (rest not applied to ML)
-2) 7:10 PM ET TOR @ CAR | TOR ML 235 (betrivers) | model 47.1% | implied 29.9% | edge +17.2pp | fair 112 | rest_adv_home 0 (rest not applied to ML)
-3) 7:00 PM ET TBL @ OTT | TBL ML 140 (lowvig) | model 57.2% | implied 41.7% | edge +15.5pp | fair -134 | rest_adv_home -1 (rest not applied to ML)
-4) 7:10 PM ET WPG @ VGK | WPG ML 145 (betrivers) | model 52.6% | implied 40.8% | edge +11.8pp | fair -111 | rest_adv_home 0 (rest not applied to ML)
-5) 10:10 PM ET UTA @ LAK | UTA ML -101 (lowvig) | model 57.8% | implied 50.2% | edge +7.5pp | fair -137 | rest_adv_home 0 (rest not applied to ML)
-6) 7:10 PM ET COL @ NYR | COL ML -155 (draftkings) | model 67.1% | implied 60.8% | edge +6.3pp | fair -204 | rest_adv_home 0 (rest not applied to ML)
+1) 3:08 PM ET SJS @ PIT | PIT ML 220 (betmgm) | model 45.5% | implied 31.2% | edge +14.3pp | fair 120 | rest_adv_home 0 (rest not applied to ML)
+2) 5:10 PM ET NSH @ STL | NSH ML 118 (betrivers) | model 58.7% | implied 45.9% | edge +12.8pp | fair -142 | rest_adv_home 0 (rest not applied to ML)
+3) 8:10 PM ET WPG @ ANA | WPG ML 132 (betrivers) | model 55.3% | implied 43.1% | edge +12.2pp | fair -123 | rest_adv_home 0 (rest not applied to ML)
 
 TOTALS SIGNALS
-1) 3:38 PM ET WSH @ CGY | Under 12.5 150 (betmgm) | model 98.7% | implied 40.0% | edge +58.7pp | fair -7622 | mu_total 6.31 | line half(12.5) | rest_adv_home 0 (rest applied)
-2) 3:08 PM ET NJD @ PIT | Under 9.5 -250 (betmgm) | model 88.9% | implied 71.4% | edge +17.5pp | fair -805 | mu_total 6.36 | line half(9.5) | rest_adv_home 0 (rest applied)
-3) 7:00 PM ET TBL @ OTT | Over 5.5 101 (lowvig) | model 58.8% | implied 49.8% | edge +9.0pp | fair -143 | mu_total 6.21 | line half(5.5) | rest_adv_home -1 (rest applied)
-4) 7:10 PM ET WPG @ VGK | Under 6.5 -110 (betus) | model 58.9% | implied 52.4% | edge +6.5pp | fair -143 | mu_total 6.11 | line half(6.5) | rest_adv_home 0 (rest applied)
-5) 10:10 PM ET UTA @ LAK | Under 6.5 -115 (betus) | model 58.7% | implied 53.5% | edge +5.2pp | fair -142 | mu_total 6.12 | line half(6.5) | rest_adv_home 0 (rest applied)
-6) 10:10 PM ET DAL @ VAN | Under 6.5 -120 (betmgm) | model 57.4% | implied 54.5% | edge +2.8pp | fair -135 | mu_total 6.20 | line half(6.5) | rest_adv_home 0 (rest applied)
+1) 3:08 PM ET SJS @ PIT | Over 5.5 110 (fanduel) | model 60.5% | implied 47.6% | edge +12.9pp | fair -153 | mu_total 6.33 | line half(5.5) | rest_adv_home 0 (rest applied)
+2) 8:10 PM ET BUF @ SEA | Under 6.5 101 (betonlineag) | model 58.6% | implied 49.8% | edge +8.9pp | fair -142 | mu_total 6.12 | line half(6.5) | rest_adv_home 0 (rest applied)
+3) 5:10 PM ET NSH @ STL | Under 6.5 -109 (lowvig) | model 60.1% | implied 52.2% | edge +7.9pp | fair -150 | mu_total 6.03 | line half(6.5) | rest_adv_home 0 (rest applied)
+4) 8:10 PM ET WPG @ ANA | Under 6.5 120 (betus) | model 52.1% | implied 45.5% | edge +6.6pp | fair -109 | mu_total 6.54 | line half(6.5) | rest_adv_home 0 (rest applied)
 
 SKIPPED GAMES (short reasons)
 None
