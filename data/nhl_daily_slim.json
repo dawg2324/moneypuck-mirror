@@ -1,6 +1,6 @@
 {
   "data_date_et": "2026-12-11",
-  "generated_at_utc": "2026-12-11T07:02:45Z",
+  "generated_at_utc": "2026-12-11T07:33:54Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [
@@ -90,12 +90,12 @@
         "id": "NYI_vs_CAR_2026-12-12",
         "totals": {
           "best": {
-            "over_book": "betmgm",
-            "over_price": -120,
-            "under_book": "lowvig",
-            "under_price": 109
+            "over_book": "mybookieag",
+            "over_price": 103,
+            "under_book": "bovada",
+            "under_price": -120
           },
-          "line": 6.0
+          "line": 6.5
         }
       },
       {
