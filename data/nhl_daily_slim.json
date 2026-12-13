@@ -1,6 +1,6 @@
 {
   "data_date_et": "2026-12-13",
-  "generated_at_utc": "2026-12-13T05:33:45Z",
+  "generated_at_utc": "2026-12-13T05:54:57Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [
@@ -52,11 +52,11 @@
             "away_book": "fanduel",
             "away_price": 320,
             "home_book": "betrivers",
-            "home_price": -345
+            "home_price": -375
           },
           "consensus_median": {
             "away_price": 310.0,
-            "home_price": -380.0
+            "home_price": -391.0
           }
         },
         "home_team": "Carolina Hurricanes",
@@ -83,7 +83,7 @@
           },
           "consensus_median": {
             "away_price": 120.0,
-            "home_price": -142.0
+            "home_price": -140.0
           }
         },
         "home_team": "New York Rangers",
@@ -136,7 +136,7 @@
             "home_price": 114
           },
           "consensus_median": {
-            "away_price": -129.0,
+            "away_price": -127.0,
             "home_price": 110.0
           }
         },
@@ -328,7 +328,7 @@
       "ok": true
     },
     "starters": {
-      "error": "upstream starters not a list",
+      "error": "HTTP Error 403: Forbidden",
       "ok": false
     },
     "teams": {
@@ -339,10 +339,10 @@
     "game_rest_count": 4,
     "goalies_count": 0,
     "league_avg_lambda": 6.267057926829268,
-    "odds_games_filtered_out_by_date": 2,
+    "odds_games_filtered_out_by_date": 0,
     "odds_games_filtered_out_missing_commence_time": 0,
     "odds_games_slim_count": 4,
-    "odds_games_unfiltered_count": 6,
+    "odds_games_unfiltered_count": 4,
     "starters_count": 0,
     "teams_count": 32,
     "teams_ok": true

@@ -1,5 +1,5 @@
 data_date_et: 2026-12-13
-generated_at_utc: 2026-12-13T05:33:45Z
+generated_at_utc: 2026-12-13T05:54:57Z
 schema_version: 1.0.14
 
 counts: odds_games_slim_count=4, game_rest_count=4, teams_count=32, starters_count=0
