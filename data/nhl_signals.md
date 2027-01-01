@@ -1,21 +1,21 @@
 data_date_et: 2027-01-01
-generated_at_utc: 2027-01-01T21:14:54Z
+generated_at_utc: 2027-01-01T21:39:46Z
 schema_version: 1.0.14
 
 counts: odds_games_slim_count=5, game_rest_count=5, teams_count=32, starters_count=0
 starters: No starters posted yet (signals ignore goalie adjustments).
 
 MONEYLINE SIGNALS
-1) 2:09 PM ET FLA @ NSH | FLA ML 235 (mybookieag) | model 59.6% | implied 29.9% | edge +29.7pp | fair -147 | rest_adv_home 0 (rest not applied to ML)
-2) 3:08 PM ET BOS @ CHI | BOS ML 195 (betmgm) | model 60.6% | implied 33.9% | edge +26.7pp | fair -154 | rest_adv_home 0 (rest not applied to ML)
-3) 4:08 PM ET PHI @ SJS | PHI ML 104 (lowvig) | model 61.2% | implied 49.0% | edge +12.2pp | fair -158 | rest_adv_home 0 (rest not applied to ML)
-4) 6:10 PM ET MIN @ PIT | PIT ML 200 (bovada) | model 41.2% | implied 33.3% | edge +7.9pp | fair 143 | rest_adv_home 0 (rest not applied to ML)
+1) 6:10 PM ET MIN @ PIT | PIT ML 204 (betonlineag) | model 41.2% | implied 32.9% | edge +8.3pp | fair 143 | rest_adv_home 0 (rest not applied to ML)
+2) 4:08 PM ET PHI @ SJS | SJS ML 190 (betmgm) | model 38.8% | implied 34.5% | edge +4.3pp | fair 158 | rest_adv_home 0 (rest not applied to ML)
+3) 2:09 PM ET FLA @ NSH | FLA ML -130 (draftkings) | model 59.6% | implied 56.5% | edge +3.1pp | fair -147 | rest_adv_home 0 (rest not applied to ML)
 
 TOTALS SIGNALS
-1) 2:09 PM ET FLA @ NSH | Under 8.5 100 (draftkings) | model 80.2% | implied 50.0% | edge +30.2pp | fair -405 | mu_total 6.41 | line half(8.5) | rest_adv_home 0 (rest applied)
-2) 3:08 PM ET BOS @ CHI | Over 5.5 150 (betmgm) | model 59.1% | implied 40.0% | edge +19.1pp | fair -144 | mu_total 6.23 | line half(5.5) | rest_adv_home 0 (rest applied)
-3) 4:08 PM ET NJD @ ANA | Under 6.5 104 (betonlineag) | model 52.1% | implied 49.0% | edge +3.1pp | fair -109 | mu_total 6.53 | line half(6.5) | rest_adv_home 0 (rest applied)
-4) 6:10 PM ET MIN @ PIT | Under 6.5 -112 (draftkings) | model 55.1% | implied 52.8% | edge +2.3pp | fair -123 | mu_total 6.34 | line half(6.5) | rest_adv_home 0 (rest applied)
+1) 4:08 PM ET NJD @ ANA | Over 5.5 140 (draftkings) | model 63.6% | implied 41.7% | edge +21.9pp | fair -175 | mu_total 6.53 | line half(5.5) | rest_adv_home 0 (rest applied)
+2) 3:08 PM ET BOS @ CHI | Under 6.5 135 (mybookieag) | model 56.9% | implied 42.6% | edge +14.4pp | fair -132 | mu_total 6.23 | line half(6.5) | rest_adv_home 0 (rest applied)
+3) 2:09 PM ET FLA @ NSH | Over 7.5 380 (draftkings) | model 31.4% | implied 20.8% | edge +10.6pp | fair 218 | mu_total 6.41 | line half(7.5) | rest_adv_home 0 (rest applied)
+4) 4:08 PM ET PHI @ SJS | Over 5.5 105 (draftkings) | model 55.0% | implied 48.8% | edge +6.2pp | fair -122 | mu_total 5.97 | line half(5.5) | rest_adv_home 0 (rest applied)
+5) 6:10 PM ET MIN @ PIT | Under 6.5 -112 (draftkings) | model 55.1% | implied 52.8% | edge +2.3pp | fair -123 | mu_total 6.34 | line half(6.5) | rest_adv_home 0 (rest applied)
 
 SKIPPED GAMES (short reasons)
 None

@@ -1,6 +1,6 @@
 {
   "data_date_et": "2027-01-01",
-  "generated_at_utc": "2027-01-01T21:14:54Z",
+  "generated_at_utc": "2027-01-01T21:39:46Z",
   "schema_version": "1.0.14",
   "slim": {
     "game_rest": [
@@ -58,8 +58,8 @@
         "commence_time": "2027-01-01T19:09:07Z",
         "h2h": {
           "best": {
-            "away_book": "mybookieag",
-            "away_price": 235,
+            "away_book": "draftkings",
+            "away_price": -130,
             "home_book": "fanduel",
             "home_price": 116
           },
@@ -72,12 +72,12 @@
         "id": "FLA_vs_NSH_2027-01-01",
         "totals": {
           "best": {
-            "over_book": "fanduel",
-            "over_price": -102,
-            "under_book": "draftkings",
-            "under_price": 100
+            "over_book": "draftkings",
+            "over_price": 380,
+            "under_book": "mybookieag",
+            "under_price": -400
           },
-          "line": 8.5
+          "line": 7.5
         }
       },
       {
@@ -86,13 +86,13 @@
         "h2h": {
           "best": {
             "away_book": "betmgm",
-            "away_price": 195,
+            "away_price": 600,
             "home_book": "draftkings",
-            "home_price": -215
+            "home_price": -720
           },
           "consensus_median": {
-            "away_price": 165.0,
-            "home_price": -220.0
+            "away_price": 500.0,
+            "home_price": -900.0
           }
         },
         "home_team": "Chicago Blackhawks",
@@ -100,11 +100,11 @@
         "totals": {
           "best": {
             "over_book": "betmgm",
-            "over_price": 150,
+            "over_price": -165,
             "under_book": "mybookieag",
-            "under_price": -154
+            "under_price": 135
           },
-          "line": 5.5
+          "line": 6.5
         }
       },
       {
@@ -112,26 +112,26 @@
         "commence_time": "2027-01-01T21:08:28Z",
         "h2h": {
           "best": {
-            "away_book": "betonlineag",
-            "away_price": -135,
-            "home_book": "draftkings",
-            "home_price": 120
+            "away_book": "betmgm",
+            "away_price": -140,
+            "home_book": "fanduel",
+            "home_price": 116
           },
           "consensus_median": {
-            "away_price": -144.0,
-            "home_price": 119.0
+            "away_price": -145.0,
+            "home_price": 114.0
           }
         },
         "home_team": "Anaheim Ducks",
         "id": "NJD_vs_ANA_2027-01-01",
         "totals": {
           "best": {
-            "over_book": "fanduel",
-            "over_price": -106,
-            "under_book": "betonlineag",
-            "under_price": 104
+            "over_book": "draftkings",
+            "over_price": 140,
+            "under_book": "fanduel",
+            "under_price": -174
           },
-          "line": 6.5
+          "line": 5.5
         }
       },
       {
@@ -139,24 +139,24 @@
         "commence_time": "2027-01-01T21:08:36Z",
         "h2h": {
           "best": {
-            "away_book": "lowvig",
-            "away_price": 104,
-            "home_book": "lowvig",
-            "home_price": -118
+            "away_book": "bovada",
+            "away_price": -210,
+            "home_book": "betmgm",
+            "home_price": 190
           },
           "consensus_median": {
-            "away_price": -103.5,
-            "home_price": -120.0
+            "away_price": -225.0,
+            "home_price": 175.0
           }
         },
         "home_team": "San Jose Sharks",
         "id": "PHI_vs_SJS_2027-01-01",
         "totals": {
           "best": {
-            "over_book": "bovada",
-            "over_price": -125,
-            "under_book": "draftkings",
-            "under_price": 100
+            "over_book": "draftkings",
+            "over_price": 105,
+            "under_book": "mybookieag",
+            "under_price": -125
           },
           "line": 5.5
         }
@@ -166,14 +166,14 @@
         "commence_time": "2027-01-01T23:10:00Z",
         "h2h": {
           "best": {
-            "away_book": "betonlineag",
-            "away_price": -225,
-            "home_book": "bovada",
-            "home_price": 200
+            "away_book": "draftkings",
+            "away_price": -230,
+            "home_book": "betonlineag",
+            "home_price": 204
           },
           "consensus_median": {
-            "away_price": -230.0,
-            "home_price": 195.0
+            "away_price": -235.0,
+            "home_price": 200.0
           }
         },
         "home_team": "Pittsburgh Penguins",
